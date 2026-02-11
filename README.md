@@ -1,2 +1,2 @@
 ## Function penghitung Luas dan Keliling Lingkaran
-Program kali ini adalah untuk membuat function untuk menghitung luas dan keliling sebuah lingkaran yang dibuat menggunakan bahasa pemrogramman go.
+Program kali ini adalah untuk membuat function untuk menghitung luas dan keliling sebuah lingkaran dengan tipe data float32. Program ini dibuat menggunakan bahasa pemrogramman go.
